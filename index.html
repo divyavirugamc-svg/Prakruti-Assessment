@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ayurvedic Prakruti Parikshana</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Ayurvedic Prakruti Parikshana</h1>
+      <p class="subtitle">Answer 18 quick questions to find your prakruti (Vata / Pitta / Kapha).</p>
+    </header>
+
+    <form id="prakruti-form" autocomplete="off">
+      <ol id="questions-list">
+        <!-- Questions inserted by JavaScript -->
+      </ol>
+
+      <div class="actions">
+        <button type="submit" id="submit-btn">Get Analysis</button>
+        <button type="button" id="reset-btn">Reset</button>
+        <button type="button" id="download-csv-btn">Download CSV</button>
+      </div>
+    </form>
+
+    <section id="result" aria-live="polite" hidden>
+      <h2>Prakruti Analysis</h2>
+      <div id="summary"></div>
+      <div id="breakdown"></div>
+      <div id="advice"></div>
+      <div class="result-actions">
+        <button id="copy-result">Copy Result</button>
+        <button id="print-result">Print</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>To host online: upload these files to GitHub Pages, Netlify, or any static host.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
